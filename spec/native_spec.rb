@@ -29,6 +29,7 @@ describe BloomFilter::Native do
       expect(bf.include?("test")).to be true
       expect(bf.include?("abcd")).to be false
       expect(bf.include?("test", "test1")).to be true
+      expect(bf.include?("test", "bogus")).to be false
     end
 
     it "should work with any object's to_s" do
